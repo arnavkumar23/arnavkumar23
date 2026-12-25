@@ -2,7 +2,7 @@
 
 **AI Engineer** building production AI and data systems with Python, RAG/NLP, Azure Databricks, FastAPI/Flask, React and PostgreSQL.
 
-- AI Engineer at Jindal Stainless
+- AI Engineer at Jindal Stainless Limited
 - B.Tech in Computer Science & Engineering, NIT Nagpur (2021-2025)
 - JEE All India Rank 4944
 - Based in Gurugram, India
