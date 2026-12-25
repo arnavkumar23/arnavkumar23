@@ -1,29 +1,34 @@
-<h1 align="center">Hi 👋, I'm Arnav Kumar</h1>
-<h3 align="center">An Aspiring Software Developer from India</h3>
+# Hi, I'm Arnav Kumar
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arnavkumar23&label=Profile%20views&color=0e75b6&style=flat" alt="arnavkumar23" /> </p>
+**AI Engineer** building production AI and data systems with Python, RAG/NLP, Azure Databricks, FastAPI/Flask, React and PostgreSQL.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arnavkumar23" alt="arnavkumar23" /></a> </p>
+- AI Engineer at Jindal Stainless
+- B.Tech in Computer Science & Engineering, NIT Nagpur (2021-2025)
+- JEE All India Rank 4944
+- Based in Gurugram, India
 
-- 🔭 I’m currently working on **Software Developer**
+## What I build
 
-- 🌱 I’m currently learning **MongoDB, Express.js, React.js, Node.js and cloud deployment technologies**
+- **RAG systems** - patent/research chatbot using section-based chunking, sentence-transformers embeddings and ChromaDB for grounded retrieval
+- **AI document comparison** - PyMuPDF and Docling based extraction and semantic matching of key-value fields, reducing manual effort of 10-15 people
+- **Data pipelines and dashboards** - Azure Data Lake Storage and Azure Databricks ETL; 3MRP-POP plan-vs-actual dashboard reducing daily manual Excel effort of 2-3 people
+- **Full-stack applications** - FastAPI/Flask backends, React frontends and PostgreSQL
 
-- 🤝 I’m looking for help with **Full Stack Developer**
+## Tech stack
 
-- 💬 Ask me about **Full Stack**
+**Languages:** Python, SQL, C/C++, JavaScript  
+**AI/ML:** RAG, NLP, LangChain, sentence-transformers, ChromaDB, PyTorch, scikit-learn  
+**Backend & Data:** FastAPI, Flask, PostgreSQL, Azure Databricks, Azure Data Lake Storage, ETL  
+**Frontend:** React
 
-- 📫 How to reach me **arnavkumar971@gmail.com**
+## Selected projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/http://linkedin.com/in/arnav-kumar-575b69247" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="http://linkedin.com/in/arnav-kumar-575b69247" height="30" width="40" /></a>
-</p>
+- [Information-Centric Network](https://github.com/arnavkumar23/Information-Centric-Network) - caching-policy simulator (LRU, LFU, FIFO, MRU, FACR)
+- [Latent Vision - Unsupervised Digit Clustering](https://github.com/arnavkumar23/Latent-Vision-Unsupervised-Digit-Clustering) - autoencoder feature extraction and clustering on MNIST
+- [Daily Expense Tracker](https://github.com/arnavkumar23/Daily-Expense-Tracker) - React web application
+- [Shell Project using C](https://github.com/arnavkumar23/Shell_project_using_c) - custom Unix shell with fork/exec, redirection and signals
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Connect
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arnavkumar23&show_icons=true&locale=en&layout=compact" alt="arnavkumar23" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arnavkumar23&show_icons=true&locale=en" alt="arnavkumar23" /></p>
-
+- LinkedIn: [linkedin.com/in/arnav-kumar-575b69247](https://www.linkedin.com/in/arnav-kumar-575b69247/)
+- Email: arnavkumar971@gmail.com
